@@ -29,5 +29,6 @@ Integrované pozorovanie je suma váhovaných čiastočných pozorovaní. Váha 
 
 ### Neuronové modely pre senzorickú integráciu
 
-
-  
+Pre integrovanie signálov optimálne, pozorovateľ musí poznať varianciu pozorovaní. Existujú dva spôsoby ako dosiahnuť túto informáciu:
+* variancie sú učene na základe v minulosti vykonaných pozorovaní
+* sú určené online počas vnemového rozhodovania  
