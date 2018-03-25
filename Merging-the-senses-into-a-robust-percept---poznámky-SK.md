@@ -32,3 +32,9 @@ Integrované pozorovanie je suma váhovaných čiastočných pozorovaní. Váha 
 Pre integrovanie signálov optimálne, pozorovateľ musí poznať varianciu pozorovaní. Existujú dva spôsoby ako dosiahnuť túto informáciu:
 * variancie sú učene na základe v minulosti vykonaných pozorovaní
 * sú určené online počas vnemového rozhodovania  
+
+Prvý možnosť je málo pravdepodobná. Aj keď by mohli existovať interpolácie, aj tak je online prístup viac pravdepodobný.
+
+Tu sa naskytujú aspoň dve možnosti, ako určiť variancie online. Variancia može byť určená na základe sledovania kolísania odpoveďe na signál, buď cez nejaký časový úsek alebo cez populáciu nezávislých neurónov. Spôsob cez časovú periódu je ale len kvázi-online, pretože to može zodpovedať len dočasnému integračnému oknu. Pohľad na celú populáciu neurónov je preto najviac primeraný spôsob. 
+
+On-line určenie variancie by sa dalo dosiahnuť použitím kódov populacie, ktoré uvažujú nejaké populáciu neurónov citlivé na určitú vlastnosť objektu, povedzme jeho orientáciu. Každý neurón má inú uprednostňovanú orientáciu, na ktorú je maximálne naladený a reaguje menej na všetky ostatné orientácie. Aktivita obyvateľstva, stimulovaná s určitou orientáciou, bude mať jasne definované maximumálne označenie tejto orientácie a tiež nejaké varaincie. Pre každý relevantný senzorický signál môže existovať populácia neurónov, a vynásobením dvoch takýchto populačných aktivít pre dva signály bude mať za následok celkovú odpoveď, ktorá má vlastnosti modelu integrácie MLE. 
