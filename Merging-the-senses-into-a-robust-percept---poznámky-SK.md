@@ -15,3 +15,10 @@ Mozog neustále zbiera informácie o prostredí, aby odstránil nejednoznačnos�
 ### Použitie predchádzajúcej informácie
 
 Žiadnej senzorický signál, sám o sebe, nemôže poskytnúť informáciu o 3D priestore, preto sa "zbierajú"  ďalšie informácie. No pre interakciu s prostredím je potrebná reakcia, teda sa musí vyhrať možnosť, čo sa urobí. Otázka je potom, ako mozog príde k rozhodnutiu, ak problém je zlé vnímanie sitácie. Riešenie nejasnosti je, že mozog používa obmedzenia v zmysle informácie, ktorá je použitá a znalosti založenej na predchadzajúcej informácií.   
+
+## Senzorická integrácia
+
+Informácie z rôzných zmyslových organov môžu byť integrované, tak že je formovaný premyslený multisenzorický vnem. 
+Ak máme neustále informácie o objekte dané zrakom a hmatom, tak ktorá informácie hovorí, ako veľký je objekt? Odpoveď je, že informácie sa integrujú.
+
+Ukázalo sa, že vizuálna informácia má väčší vplyv oproti dotyku, alebo iným zmyslom. No v niektorých prípadoch dominujú iné zmyslové orgány. Je teda známe hypotéza, že dominuje, ten orgán, ktorý je najpresnejší a najvhodnejší v danom prípade. Zrak, napríklad, dominuje pri priestorovom spracovaní. 
