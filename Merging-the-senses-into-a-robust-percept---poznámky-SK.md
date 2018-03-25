@@ -22,3 +22,12 @@ Informácie z rôzných zmyslových organov môžu byť integrované, tak že je
 Ak máme neustále informácie o objekte dané zrakom a hmatom, tak ktorá informácie hovorí, ako veľký je objekt? Odpoveď je, že informácie sa integrujú.
 
 Ukázalo sa, že vizuálna informácia má väčší vplyv oproti dotyku, alebo iným zmyslom. No v niektorých prípadoch dominujú iné zmyslové orgány. Je teda známe hypotéza, že dominuje, ten orgán, ktorý je najpresnejší a najvhodnejší v danom prípade. Zrak, napríklad, dominuje pri priestorovom spracovaní. 
+
+###  Model najväčšej vierohodnosti pozorovania
+
+Integrované pozorovanie je suma váhovaných čiastočných pozorovaní. Váha čiastočneho pozorovania je úmerná jej inverznej variancii. Váhy by teda mali brať do úvahy kvalitu informácie. Aj keď by boli váhy zvolené zle, tak je integrácia vyhodnejšia ako jednotlivé pozorovania.
+
+### Neuronové modely pre senzorickú integráciu
+
+
+  
