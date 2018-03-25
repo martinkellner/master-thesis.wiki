@@ -8,7 +8,10 @@ Klúčom ku robustnému vnímaniu prostredia je kombinácia a integrácia viacer
 * Senzorická kombinácia - maximalizácia informácie získanej z viacerých zdrojov senzorických informácií.
 * Senzorická integrácia - redukcia rozptylu pozorovaní za účelom zvýšenia spoľahlivosťi.
 
-### Senzorická kombinácia
+## Senzorická kombinácia
 
 Mozog neustále zbiera informácie o prostredí, aby odstránil nejednoznačnosť, ktoré môžu vzniknúť v prípade, že neexistuje zdroj informácie, ktorá by situáciu rozlíšila. Informácie sú kombinované, môžu sa navzájom dopĺňať.
 
+### Použitie predchádzajúcej informácie
+
+Žiadnej senzorický signál, sám o sebe, nemôže poskytnúť informáciu o 3D priestore, preto sa "zbierajú"  ďalšie informácie. No pre interakciu s prostredím je potrebná reakcia, teda sa musí vyhrať možnosť, čo sa urobí. Otázka je potom, ako mozog príde k rozhodnutiu, ak problém je zlé vnímanie sitácie. Riešenie nejasnosti je, že mozog používa obmedzenia v zmysle informácie, ktorá je použitá a znalosti založenej na predchadzajúcej informácií.   
