@@ -6,5 +6,9 @@ _(Marc O. Ernst and Heinrich H. Bulthoff)_
 
 Klúčom ku robustnému vnímaniu prostredia je kombinácia a integrácia viacerých zdrojov senzorických informácií, pretože jednotlivé zdroje sami o sebe nepostačujú. Ukázalo sa, že ľudia kombinujú informácie na základe dvoch všeobecných stratégií:
 * Senzorická kombinácia - maximalizácia informácie získanej z viacerých zdrojov senzorických informácií.
-* Senzorická integrácia - 
+* Senzorická integrácia - redukcia rozptylu pozorovaní za účelom zvýšenia spoľahlivosťi.
+
+### Senzorická kombinácia
+
+Mozog neustále zbiera informácie o prostredí, aby odstránil nejednoznačnosť, ktoré môžu vzniknúť v prípade, že neexistuje zdroj informácie, ktorá by situáciu rozlíšila. Informácie sú kombinované, môžu sa navzájom dopĺňať.
 
