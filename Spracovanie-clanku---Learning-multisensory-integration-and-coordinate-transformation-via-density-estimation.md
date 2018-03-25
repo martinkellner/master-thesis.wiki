@@ -1,1 +1,0 @@
-Makin J., Fellows M., & Sabes P. (2013). Learning multisensory integration and coordinate transformation via density estimation.
