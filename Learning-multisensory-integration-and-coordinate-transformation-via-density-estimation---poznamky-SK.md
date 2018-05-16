@@ -1,7 +1,7 @@
 # Learning Multisensory Integration and Coordinate Transformation via Density Estimation
 _spracovanie článku_ 
 ## Úvod
-Ľudská myslel dostáva informácie z viacerých objektoch. Napríklad pri snahe chytiť objekt, dostávame vizuálnu a proprioceptivnu informáciu. Ak by boli tieto dve informácie nekonečne presne, tak môžeme jednu zahodiť, ale to samozrejme nie je reálne, takže zahadzovanie akýchkoľvek informácií nebude najlepší spôsob. V bayesovej štatistike to znamená, že aposteriórna pravdepodobnosť stimulu daného aktivitou integrovaných neurónov bude zodpovedať aposteriórnu vstupného signálu. Kódovanie aposterióru pre každý stimul, v integrovaných neurónoch je nevyhnutné, pretože distribúcia obsahuje informácie o dôveryhodnosti odhadu.
+Ľudská myslel dostáva informácie z viacerých objektoch. Napríklad pri snahe chytiť objekt, dostávame vizuálnu a proprioceptivnu informáciu. Ak by boli tieto dve informácie nekonečne presne, tak môžeme jednu zahodiť, ale to samozrejme nie je reálne, takže zahadzovanie akýchkoľvek informácií nebude najlepší spôsob. V bayesovej štatistike to znamená, že aposteriórna pravdepodobnosť stimulu daného aktivitou integrovaných neurónov bude zodpovedať aposterióru vstupného signálu. Kódovanie aposterióru pre každý stimul, v integrovaných neurónoch je nevyhnutné, pretože distribúcia obsahuje informácie o dôveryhodnosti odhadu.
 
 * Pri viacerých multi-senzorických infomaciach (vstupoch) sa zdá, že ľudská myseľ vyberá akcie na základe vrcholu optimálnej aposteriórnej distribúcie nad daným stimulom.
 * Viaceré štúdia naznačujú, že integrácia je učená a daný model je učení bez učiteľa. 
