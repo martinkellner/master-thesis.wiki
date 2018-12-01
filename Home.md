@@ -1,3 +1,3 @@
 * [Learning Multisensory Integration and Coordinate Transformation via Density Estimation -- report [SK]](https://github.com/martinkellner/Diploma-thesis/wiki/Learning-multisensory-integration-and-coordinate-transformation-via-density-estimation---poznamky-SK)
 * [Merging the senses into a robust percept -- report [SK]](https://github.com/martinkellner/Diploma-thesis/wiki/Merging-the-senses-into-a-robust-percept---pozn%C3%A1mky-SK#merging-the-senses-into-a-robust-percept)
-*[My notes about frame of reference](https://github.com/martinkellner/Diploma-thesis/wiki/Reference-frame)
+* [My notes about frame of reference](https://github.com/martinkellner/Diploma-thesis/wiki/Reference-frame)
