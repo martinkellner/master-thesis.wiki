@@ -1,6 +1,4 @@
-structive neural networks to implement robotic information
-process systems [37]. During the training phase of such
-networks, the network structure is increasing. Robotic reaching ability is implemented by two approaches: (1) forward and inverse kinematics based on mathematics and (2) learning approach that uses mainly some artificial neural network.
+During the training phase of such networks, the network structure is increasing. Robotic reaching ability is implemented by two approaches: (1) forward and inverse kinematics based on mathematics and (2) learning approach that uses mainly some artificial neural network.
 
 Current research is mostly focused on how to map visual stimuli to hand space. There are many approaches (researches) that try do this task, but usually, are missing several human reaching features such as human automatic response actions. Consider the situation when the robot is performing a reaching movement, and some unexpected obstacle is placed in the way of the movement. In this case, if there is no implementation for detecting an unexpected object the robot can get into trouble. 
 
@@ -16,8 +14,7 @@ Scientists from developmental robotics suggest using constructive neural network
 Therefore, constructive neural networks are more suitable for developmental robotics than other static topology networks, such as Back-Propagation or Radius-Based-Function networks. 
 Recent research indicates that the LWPR network [39] is the most popular and powerful learning method for robots
 to learn to control their mechanisms [38]. The LWPR performs both input projection and incremental regression of
-local linear models simultaneously [38], [40]. Especially, the LWPR network is suitable for robotic incremental 
-learning with redundant or sparse data in high dimensional spaces [41].
+local linear models simultaneously [38], [40]. Especially, the LWPR network is suitable for robotic incremental learning with redundant or sparse data in high dimensional spaces [41].
 
 **Methods:**
 
