@@ -1,5 +1,3 @@
-
-
 Instead of the spatial location of an object that is provided by the retina, the human arm is attached to the shoulder, therefore muscle contraction must be specified to a fixed point, that means, the object location must be transformed from gaze-centered representation (reference frame) into a representation that is centered on the insertion points of the arm muscles (shoulder or arm). 
 
 **Gaze-centered encoding of Reach targets:**
@@ -17,6 +15,10 @@ The eccentricity in this topographical map defines the direction of a potential 
 this target is specified both by monocular (accommodation, relative object size, shading, perspective, etc.)
 and binocular (retinal disparity and convergence) information.
 
-**(In the next section is a pretty good description of computation of a target location in the brain):** How the brain computes required information to determine an object location in its various parts.
+**(In the next section is a pretty good description of the computation of a target location in the brain):** How the brain computes required information to determine an object location in its various parts.
 
 **Updating of Spatial Memory: **
+
+In order to keep a stable representation of the environment is necessary to constantly update the representation as we move. The must is the drawback of gaze-centered representation.
+
+
