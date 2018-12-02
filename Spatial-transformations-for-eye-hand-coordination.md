@@ -17,7 +17,7 @@ and binocular (retinal disparity and convergence) information.
 
 **(In the next section is a pretty good description of the computation of a target location in the brain):** How the brain computes required information to determine an object location in its various parts.
 
-**Updating of Spatial Memory: **
+**Updating of Spatial Memory:**
 
 In order to keep a stable representation of the environment is necessary to constantly update the representation as we move. The must is the drawback of gaze-centered representation.
 
