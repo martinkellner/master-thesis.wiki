@@ -22,7 +22,3 @@ Some picture shows the human-like reaching architecture of the robotic system. T
 system; (2) retina-like visual system; (3) head motor system; (4) forward network; (5) reverse network; and (6) robotic arm.
 
 ![Model architecture](https://github.com/martinkellner/Diploma-thesis/blob/master/notes/images/Screenshot%20from%202018-12-02%2014-05-13.png)
-
-
-
-
