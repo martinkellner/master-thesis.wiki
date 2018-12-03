@@ -1,5 +1,7 @@
 Instead of the spatial location of an object that is provided by the retina, the human arm is attached to the shoulder, therefore muscle contraction must be specified to a fixed point, that means, the object location must be transformed from gaze-centered representation (reference frame) into a representation that is centered on the insertion points of the arm muscles (shoulder or arm). 
 
+## Visual Representations of Reach Space
+
 **Gaze-centered encoding of Reach targets:**
 
 The spatial information reached by the visual cortex depends on gaze direction because of the projection of a visual object changes with the direction of the eyes. This gaze-centered representation of
@@ -20,5 +22,27 @@ and binocular (retinal disparity and convergence) information.
 **Updating of Spatial Memory:**
 
 In order to keep a stable representation of the environment is necessary to constantly update the representation as we move. The must is the drawback of gaze-centered representation.
+
+It has recently been shown that remapping can be accomplished internally using only eye-movements signals from the oculomotor system. Also, it has been shown that remapping and vision together give better performance as only vision.
+
+The areas, in and around the medial bank of the intraparietal sulcus of the
+parietal cortex, are significant in representing and remapping reach targets in gaze-centered coordinates. The receptive field corresponding to the visual locations that active neurons have been shown to shift during an eye movement to correspond to the remapped location of the target. Remapping of target location across saccades has also been shown in the posterior parietal cortex and also in visual areas such as V3A, V3, and V2. 
+
+In summary, the complete 3-D locations of reach goals are represented in gaze-centered coordinates and these representations are updated during various movements of the body
+
+## Motor coding in reach movements
+
+**Shoulder-Centered Encoding of Reach Plans:**
+
+The brain needs to specify a movement vector in shoulder-centered reference frame as a difference between the target position and the current position.
+It has been shown that invididual neurons respond to a certain movement direction, which is known as the neuron's preffered direction. The activity of such neurons decreases as the angular distance between the movement vector and the preferred direction increases, this pattern is known as a cosine tuning of neural activity.
+
+To specify a reach plan is necessary to know the amplitude of the desired movement. There is a contradiction about whether both of the direction and the amplitude are encoded together or separately. One unifying solution for the contradiction might be that, at the neural level, direction and amplitude are encoded together, but are read out by different mechanisms to generate muscle activations.
+
+**Planned Movement Vectors and Kinematics: **
+
+In addition to muscle activations to move the arm is needed also to specify the amplitude, that means,  determine correct force for each of set muscles. 
+The brain represent motor plans in shoulder-centered coordinates in the premotor and motor cortices and then them those representation of the desired reacht into muscle activations.
+
 
 
