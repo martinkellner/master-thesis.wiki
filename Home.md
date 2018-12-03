@@ -2,4 +2,4 @@
 * [Merging the senses into a robust percept -- report [SK]](https://github.com/martinkellner/master-thesis/wiki/Merging-the-senses-into-a-robust-percept---pozn%C3%A1mky-SK#merging-the-senses-into-a-robust-percept)
 * [My notes about frames of reference](https://github.com/martinkellner/master-thesis/wiki/Reference-frame)
 * Enhanced Robotic Hand eye Coordination inspired from Human like Behavioral Patterns
-* [Spatial-transformations-for-eye-hand-coordination] (https://github.com/martinkellner/master-thesis/wiki/Spatial-transformations-for-eye-hand-coordination)
+* [Spatial transformations for eye-hand coordination](https://github.com/martinkellner/master-thesis/wiki/Spatial-transformations-for-eye-hand-coordination)
