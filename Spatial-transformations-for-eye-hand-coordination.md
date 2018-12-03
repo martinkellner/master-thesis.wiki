@@ -35,14 +35,19 @@ In summary, the complete 3-D locations of reach goals are represented in gaze-ce
 **Shoulder-Centered Encoding of Reach Plans:**
 
 The brain needs to specify a movement vector in shoulder-centered reference frame as a difference between the target position and the current position.
-It has been shown that invididual neurons respond to a certain movement direction, which is known as the neuron's preffered direction. The activity of such neurons decreases as the angular distance between the movement vector and the preferred direction increases, this pattern is known as a cosine tuning of neural activity.
+It has been shown that individual neurons respond to a certain movement direction, which is known as the neuron's preferred direction. The activity of such neurons decreases as the angular distance between the movement vector and the preferred direction increases, this pattern is known as a cosine tuning of neural activity.
 
 To specify a reach plan is necessary to know the amplitude of the desired movement. There is a contradiction about whether both of the direction and the amplitude are encoded together or separately. One unifying solution for the contradiction might be that, at the neural level, direction and amplitude are encoded together, but are read out by different mechanisms to generate muscle activations.
 
-**Planned Movement Vectors and Kinematics: **
+**Planned Movement Vectors and Kinematics:**
 
 In addition to muscle activations to move the arm is needed also to specify the amplitude, that means,  determine correct force for each of set muscles. 
-The brain represent motor plans in shoulder-centered coordinates in the premotor and motor cortices and then them those representation of the desired reacht into muscle activations.
+The brain represents motor plans in shoulder-centered coordinates in the premotor and motor cortices and then them those representations of the desired reach into muscle activations.
 
+## The Visuomotor Transformation
 
+**Comparison between Hand and Target Positions:**
 
+To compute the reach movement vector the areas in the brain that carry out this computation must receive signals providing the spacial information of both the target location and hand. The representations of hand and target location must be in the same reference frame. Currently, it is not clear which areas of the brain perform the comparison between hand and target position, but in the article are described some possibilities.
+
+**Transformation of reference frames:**
