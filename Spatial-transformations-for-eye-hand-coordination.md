@@ -51,3 +51,23 @@ The brain represents motor plans in shoulder-centered coordinates in the premoto
 To compute the reach movement vector the areas in the brain that carry out this computation must receive signals providing the spacial information of both the target location and hand. The representations of hand and target location must be in the same reference frame. Currently, it is not clear which areas of the brain perform the comparison between hand and target position, but in the article are described some possibilities.
 
 **Transformation of reference frames:**
+If the head rotates, the eyes shift their position in space. Not taking translations into account could
+result in a mislocalization of target position during the reach.
+
+Brain areas involved in this transformation would necessarily require extraretinal signals about the rotation
+of the eyes and head in addition to representing the three-dimensional hand and/or target locations.
+
+Probably the most important finding is the discovery of neurons (both real and simulated) which alter their response magnitude based on extraretinal eye and/or head position signals, without changing the gaze-centered location of their visual receptive fields. This modulation of response magnitude is known as a gain field.
+
+The individual multimodal neurons inside this population act like basis functions in that they provide a
+unique representational set and can be combined (by linear summation) in different ways to produce the
+desired reference frame output.
+
+The shortcoming of the concept of basis function neurons is that every possible combination of signals
+must be represented, which could lead to a large number of units in the population, a dilemma called the curse of dimensionality.
+
+
+the brain compromises between basis function neurons – implying the presence of gain
+fields – and explicit representations (e.g., shoulder-centered encoding of the desired movement vector) in various reference frames. *(that is not sure)*
+
+Gain fields are thought to be the implicit code that implements the visuomotor transformation between an explicit gaze-centered code and an explicit shoulder-centered reach plan.
