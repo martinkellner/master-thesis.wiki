@@ -1,6 +1,7 @@
+**Book: Moving in three-dimensional space**
+
 Question is how is sensory information used to control a movement?
 We need to determine how information is encoded by the population of neurons.
-
 
 Definition of reference of frame: Consider two men, the first one is a passenger in a moving train and another one is standing at the train station watching first one. We can say that the passenger is fixed to the train and second is fixed to the station (or to the earth). Just imagine a situation in which the passenger makes a book fall down vertically. In the train's reference of frame can be the event described as direct fall of the book, however, from the perspective of the observer fixed to the earth the book will drop along a curved path. 
 
